@@ -42,7 +42,7 @@
 5. Steel
 6. Uranium
 
-### List of Rare Resources
+### List of Rarities
 
 1. Cotton
 2. Spices
