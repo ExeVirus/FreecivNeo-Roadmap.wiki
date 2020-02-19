@@ -44,7 +44,7 @@
 
 ### List of Rare Resources
 
-1.Cotton
+1. Cotton
 2. Spices
 3. Sugar
 4. Beaver
