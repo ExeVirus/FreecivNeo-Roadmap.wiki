@@ -4,7 +4,7 @@
 
 ### [Music](Music.md)
 
-### [Map Generation Plan](0 AD Map Generation.md)
+### [Map Generation Plan](0_AD_Map_Generation.md)
 
 ### [Units](Units.md)
 
