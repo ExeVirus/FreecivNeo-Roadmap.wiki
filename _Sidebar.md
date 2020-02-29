@@ -10,15 +10,15 @@
 * [Convoy](Convoy.md)
 * [Convoy](Convoy.md)
 ### Masters
-* Master [Wordsmith](Wordsmith.md)
-* Master [Artist](Artist.md)
-* Master [Musician](Musician.md)
-* Master [Tactician](Tactician.md)
-* Master [Admiral](Admiral.md)
-* Master [Craftsman](Craftsman.md)
-* Master [Farmer](Farmer.md)
-* Master [Guru](Guru.md)
-* Master [Trader](Trader.md)
+* [Master Wordsmith](Wordsmith.md)
+* [Master Artist](Artist.md)
+* [Master Musician](Musician.md)
+* [Master Tactician](Tactician.md)
+* [Master Admiral](Admiral.md)
+* [Master Craftsman](Craftsman.md)
+* [Master Farmer](Farmer.md)
+* [Master Guru](Guru.md)
+* [Master Trader](Trader.md)
 ### Non-Combat Units
 
 
