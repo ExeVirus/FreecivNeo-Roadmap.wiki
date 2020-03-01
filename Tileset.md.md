@@ -39,7 +39,7 @@
 2. Iron
 3. Coal
 4. Petrol
-5. Steel
+5. Alluminum
 6. Uranium
 
 ### List of Rarities
