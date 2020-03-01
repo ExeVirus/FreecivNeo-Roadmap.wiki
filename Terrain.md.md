@@ -9,11 +9,11 @@ Most land can be terraformed given enough time and a worker. For example, after 
 | Name | Food | Production | Gold | Resources Found Here | Movement Modifer | Defensive Effect |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Coast](Coast.md) | 1 | 0 | 0 | Fish, Petrol, Lobster | 1 | 0% |
-| Ocean | 1 | 0 | 0 | Fish, Petrol, Whales | 1 | 0% | 
-| Grassland | 2 | 0 | 0 | Cattle, Sheep, Grain, Oxen, Horses, Cotten, Spices, Sugar, Silk Worms, Dyes, Grapes, Chocolate | 1 | 0% |
-| Prairie | 1 | 1 | 0 | Cattle, Sheep, Grain, Oxen, Horses, Beaver, Silk Worms, Grapes, Salt | 1 | 0% |
-| Highlands | 0 | 2 | 0
-| Desert
-| Tundra
-| Snow
-| Mountain
+| [Ocean](Ocean.md) | 1 | 0 | 0 | Fish, Petrol, Whales | 1 | 0% | 
+| [Grassland](Grassland.md) | 2 | 0 | 0 | Cattle, Sheep, Grain, Oxen, Horses, Cotten, Spices, Sugar, Silk Worms, Dyes, Grapes, Chocolate, Elephants | 1 | 0% |
+| [Prairie](Prairie.md) | 1 | 1 | 0 | Cattle, Sheep, Grain, Oxen, Horses, Beaver, Silk Worms, Grapes, Salt | 1 | 0% |
+| [Highlands](Highlands.md) | 0 | 2 | 0 | Sheep, Clay, Stone, Iron, Coal, Alluminum, Uranium, Copper, Silver, Gold, Marble, Gems, Diamond | 2 | 25% |
+| [Desert](Desert.md) | 0 | 0 | 0 | Oasis, Clay, Stone, Iron, Petrol, Uranium, Frankincense, Silver, Salt | 1 | -5% |
+| [Tundra](Tundra.md) |
+| [Snow](Snow.md) |
+| [Mountain](Mountain.md) |
