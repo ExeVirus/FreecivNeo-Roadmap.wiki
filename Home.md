@@ -1,10 +1,13 @@
 # Freeciv Neo Wiki
+***
 
-### [Tilesets](Tileset.md)
+- [Home](Home.md)
+- [NeoRoadmap](NeoRoadmap.md)
+- [Technologies](Technologies.md)
+- [ Units](Units.md)
+- [Terrain](Terrain.md)
+- [Buildings](Buildings.md)
+- [Nations](Nations.md)
+- [Neo Concepts](Neo_Concepts.md)
 
-### [Music](Music.md)
-
-### [Map Generation Plan](0_AD_Map_Generation.md)
-
-### [Units](Units.md)
 
