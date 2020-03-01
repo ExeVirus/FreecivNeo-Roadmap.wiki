@@ -1,9 +1,11 @@
 # Terrain in Freeciv Neo
 Freeciv-Neo uses many different types of terrain to re-create the world around us. These are various combinations of base terrain, such as Rain Forest, Prairie, Highlands, etc. 
 
-What makes things hard to understand is there are such things as a Desert Highland. In cases like these, the final terrain listed is the value of the terrain for production and modifers values. For example, a Desert Highland is a highland for production values, but will look different from a prairie highland. 
+What makes things hard to understand is there are such things as a Desert Highland. In cases like these, the final terrain listed is the value of the terrain for production and modifiers values. For example, a Desert Highland is a highland for production values, but will look different from a prairie highland. 
 
-Most land can be terraformed given enough time and a worker. For example, after researching [Mining](Mining.md), a worker is able to clear-cut a Prairie, forest, revealing the terrain underneath: Prairie. 
+Most land can be terraformed given enough time and a worker. For example, after researching [Mining](Mining.md), a worker is able to clear-cut a Prairie, forest, revealing the terrain underneath: Prairie. As another example, a lake can be drained into a wetland, and then further drained into a prairie, though this kind of operation can take many turns and is often not worth the effort, it is possible. 
+
+Below, you will find a base terrain table describing the various end-type terrains you will find in Freeciv Neo, followed by a core resources table, terrain resources, and rarities table. 
 
 ## Base Terrain Values Table
 | Name | Food | Production | Gold | Resources Found Here | Movement Modifer | Defensive Effect |
