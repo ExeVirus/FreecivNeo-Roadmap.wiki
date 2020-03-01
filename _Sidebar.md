@@ -24,7 +24,7 @@
   * [Scout](Scout.md)
   * [Clubman](Clubman.md)
   * [Slinger](Slinger.md)
-  * [Shamman](Shamman.md)
+  * [Shaman](Shaman.md)
   * [Axe-Thrower](Axe-Thrower.md)
   * [Canoe](Canoe.md)
 * ##### Ancient Era
@@ -63,11 +63,35 @@
   * [Ironclad](Ironclad.md)
 * ##### Machine Era
   * [Machine Gun](Machine_Gun.md)
-  * 
+  * [AA Gun](AA_Gun.md)
+  * [Early Infantry](Early_Infanty.md)
+  * [Infantry](Infantry.md)
+  * [Destroyer](Destroyer.md)
+  * [Battleship](Battleship.md)
+  * [Carrier](Carrier.md)
+  * [Submarine](Submarine.md)
+  * [Early Tank](Early_Tank.md)
+  * [Early Bomber](Early_Bomber.md)
+  * [Biplane](Biplane.md)
 * ##### Atomic Era
+  * [Bazooka](bazooka.md)
+  * [Mobile Artillery](Mobile Artillery.md)
+  * [Anti-Tank Gun](Anti-Tank_Gun.md)
+  * [Mobile AA](Mobile_AA.md)
+  * [Paratropper](Paratrooper.md)
+  * [Tank](Tank.md)
+  * [Bomber](Bomber.md)
+  * [Fighter](Fighter.md)
+  * [Apache](Apache.md)
+  * [Atom Bomb](Atom_Bomb.md)
 * ##### Space Era
-
-
-
-
-
+  * [Mechanized Infantry](Mechanized Infantry.md)
+  * [Special Ops](Special_Ops.md)
+  * [Missile Cruiser](Missle_Cruiser.md)
+  * [Nuclear Submarine](Nuclear_Submarine.md)
+  * [Modern Tank](Modern Tank.md)
+  * [Stealth Bomber](Stealth_Bomber.md)
+  * [Jet Fighter](Jet_Fighter.md)
+  * [Spy Plane](Spy_Plane.md)
+  * [Missle](Missle.md)
+  * [ICBM](ICBM.md)
