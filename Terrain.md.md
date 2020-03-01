@@ -8,7 +8,7 @@ Most land can be terraformed given enough time and a worker. For example, after 
 ## Base Terrain Values Table
 | Name | Food | Production | Gold | Resources Found Here | Movement Modifer | Defensive Effect |
 | --- | --- | --- | --- | --- | --- | --- |
-| Coast | 1 | 0 | 0 | Fish, Petrol, Lobster | 1 | 0% |
+| [Coast](Coast.md) | 1 | 0 | 0 | Fish, Petrol, Lobster | 1 | 0% |
 | Ocean | 1 | 0 | 0 | Fish, Petrol, Whales | 1 | 0% | 
 | Grassland | 2 | 0 | 0 | Cattle, Sheep, Grain, Oxen, Horses, Cotten, Spices, Sugar, Silk Worms, Dyes, Grapes, Chocolate | 1 | 0% |
 | Prairie | 1 | 1 | 0 | Cattle, Sheep, Grain, Oxen, Horses, Beaver, Silk Worms, Grapes, Salt | 1 | 0% |
