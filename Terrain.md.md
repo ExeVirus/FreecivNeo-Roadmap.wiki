@@ -3,7 +3,7 @@ Freeciv-Neo uses many different types of terrain to re-create the world around u
 
 What makes things hard to understand is there are such things as a Desert Highland. In cases like these, the final terrain listed is the value of the terrain for production and modifers values. For example, a Desert Highland is a highland for production values, but will look different from a prairie highland. 
 
-Most land can be terraformed given enough time and a worker. For example, after researching [Mining](Mining.md), a worker is able to clear-cut a forest, revealing the terrain underneath.
+Most land can be terraformed given enough time and a worker. For example, after researching [Mining](Mining.md), a worker is able to clear-cut a Prairie, forest, revealing the terrain underneath: Prairie. 
 
 ## Base Terrain Values Table
 | Name | Food | Production | Gold | Resources Found Here | Movement Modifer | Defensive Effect |
