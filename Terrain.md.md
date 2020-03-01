@@ -10,10 +10,18 @@ Most land can be terraformed given enough time and a worker. For example, after 
 | --- | --- | --- | --- | --- | --- | --- |
 | [Coast](Coast.md) | 1 | 0 | 0 | Fish, Petrol, Lobster | 1 | 0% |
 | [Ocean](Ocean.md) | 1 | 0 | 0 | Fish, Petrol, Whales | 1 | 0% | 
-| [Grassland](Grassland.md) | 2 | 0 | 0 | Cattle, Sheep, Grain, Oxen, Horses, Cotten, Spices, Sugar, Silk Worms, Dyes, Grapes, Chocolate, Elephants | 1 | 0% |
+| [Grassland](Grassland.md) | 2 | 0 | 0 | Cattle, Sheep, Grain, Oxen, Horses, Cotten, Spices, Sugar, Silk Worms, Dyes, Grapes, Chocolate, Elephants, Fruit | 1 | 0% |
 | [Prairie](Prairie.md) | 1 | 1 | 0 | Cattle, Sheep, Grain, Oxen, Horses, Beaver, Silk Worms, Grapes, Salt | 1 | 0% |
 | [Highlands](Highlands.md) | 0 | 2 | 0 | Sheep, Clay, Stone, Iron, Coal, Alluminum, Uranium, Copper, Silver, Gold, Marble, Gems, Diamond | 2 | 25% |
-| [Desert](Desert.md) | 0 | 0 | 0 | Oasis, Clay, Stone, Iron, Petrol, Uranium, Frankincense, Silver, Salt | 1 | -5% |
-| [Tundra](Tundra.md) |
-| [Snow](Snow.md) |
-| [Mountain](Mountain.md) |
+| [Desert](Desert.md) | 0 | 0 | 0 | Clay, Stone, Iron, Petrol, Uranium, Frankincense, Silver, Salt | 1 | -5% |
+| [Tundra](Tundra.md) | 1 | 0 | 0 | Deer, Stone, Iron, Coal, Uranium, Petrol, Copper | 1 | -5% |
+| [Snow](Snow.md) | 0 | 0 | 0 | Deer, Stone, Uranium | 1 | -10% |
+| [Mountain](Mountain.md) | 0 | 0 | 0 | N/A | N/A | +25% |
+| [Forest](Forest.md) | 1 | 1 | 0 | Deer, Fruit, Spices, Beaver, Grapes | 2 | 25% |
+| [Rain Forest](Rain_Forest.md) | 2 | 0 | 0 | Fruit, Clay, Sugar, Dyes, Gems, Chocolate | 2 | 25% |
+| [Wetland](Wetland.md) | 1 | 0 | 0 | Clay, Sugar, Silk Worms | 2 | -10% |
+| [Atoll](Atoll.md) | 2 | 1 | 0 | Fish, Gems | 1 | -10% | 
+| [Flood Plains](Flood_Plains.md) | 2 | 0 | 0 | Grain, Clay, Petrol, Frankincense, Gold, Marble, Salt | 1 | 0% |
+| [Ice](Ice.md) | 0 | 0 | 0 | N/A | N/A | +10% |
+| [Lake](Lake.md) | 2 | 0 | 0 | Fish, Salt | 1 | 0% |
+| [Oasis](Oasis.md) | 3 | 0 | 1 | None | 1 | 5% |
