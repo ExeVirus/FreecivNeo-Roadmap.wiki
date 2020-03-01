@@ -7,7 +7,7 @@ Most land can be terraformed given enough time and a worker. For example, after 
 
 Below, you will find a base terrain table describing the various end-type terrains you will find in Freeciv Neo, followed by a core resources table, terrain resources, and rarities table. 
 
-## Base Terrain Values Table
+## Base Terrain & Values
 | Name | Food | Production | Gold | Resources Found Here | Movement Modifer | Defensive Effect |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Coast](Coast.md) | 1 | 0 | 0 | Fish, Petrol, Lobster | 1 | 0% |
@@ -27,3 +27,27 @@ Below, you will find a base terrain table describing the various end-type terrai
 | [Ice](Ice.md) | 0 | 0 | 0 | N/A | N/A | +10% |
 | [Lake](Lake.md) | 2 | 0 | 0 | Fish, Salt | 1 | 0% |
 | [Oasis](Oasis.md) | 3 | 0 | 1 | None | 1 | 5% |
+
+## Core Resources
+| Name | Food | Production | Gold | Food when Improved | Production when improved | Gold when improved |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Horse](Horse.md) | 0 | 1 | 0 | 0 | 1 | 0 |
+| [Iron](Iron.md) | 0 | 1 | 0 | 0 | 1 | 0 |
+| [Coal](Coal.md) | 0 | 1 | 0 | 0 | 1 | 0 |
+| [Petrol](Petrol.md) | 0 | 1 | 1 | 0 | 1 | 1 |
+| [Alluminum](Alluminum | 0 | 1 | 0 | 0 | 2 | 0 |
+| [Uranium](Uranium.md) | 0 | 1 | 0 | 0 | 0 | 0 |
+
+## Terrain Resources
+| Name | Food (Granary/Lighthouse) | Production (Lighthouse+Seaport/Stable) | Gold (Lighthouse+Seaport) | Food when Improved (Fertilizer) | Production when improved | Gold when improved |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Fruit](Fruit.md) | 1 (2) | 0 | 0 | 2 (3) | -1 | 0 | 
+| [Cattle](Cattle.md) | 1 | 0 (1) | 0 | 0 | 1 | 0 |
+| [Deer](Deer.md) | 1 (2) | 0 | 0 | 0 | 1 | 0 |
+| [Fish](Fish.md) | 1 (2) | 0 (2) | 0 (1) | 1 | 0 | 0 | 
+| [Sheep](Sheep.md) | 1 | 0 (1) | 0 | 1 | 0 | 0 |
+| [Grain](Grain.md) | 1 (1) | 0 | 0 | 1 | 0 | 0 |
+| [Oxen](Oxen.md) | 1 | 0 | 0 | 0 | 1 | 0 |
+| [Clay](Clay.md) | 0 | 1 | 0 | 0 | 1 | 0 |
+| [Stone](Stone.md) | 0 | 1 (2) | 0 | 0 | 1 | 0 |
+
