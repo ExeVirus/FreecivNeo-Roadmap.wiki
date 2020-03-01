@@ -35,7 +35,7 @@ Below, you will find a base terrain table describing the various end-type terrai
 | [Iron](Iron.md) | 0 | 1 | 0 | 0 | 1 | 0 |
 | [Coal](Coal.md) | 0 | 1 | 0 | 0 | 1 | 0 |
 | [Petrol](Petrol.md) | 0 | 1 | 1 | 0 | 1 | 1 |
-| [Alluminum](Alluminum | 0 | 1 | 0 | 0 | 2 | 0 |
+| [Alluminum](Alluminum.md) | 0 | 1 | 0 | 0 | 2 | 0 |
 | [Uranium](Uranium.md) | 0 | 1 | 0 | 0 | 0 | 0 |
 
 ## Terrain Resources
