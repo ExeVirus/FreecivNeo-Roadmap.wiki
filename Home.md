@@ -1,7 +1,7 @@
 # Freeciv Neo Wiki
 ***
 
-- [Home](Home.md)
+- [Home](Home)
 - [NeoRoadmap](NeoRoadmap.md)
 - [Technologies](Technologies.md)
 - [ Units](Units.md)
