@@ -1,5 +1,5 @@
 # Terrain in Freeciv Neo
-Freeciv-Neo uses many different types of terrain to re-create the world around us. These are various combinations of base terrain, such as Jungle, Hill, Prairie, Highlands, etc. 
+Freeciv-Neo uses many different types of terrain to re-create the world around us. These are various combinations of base terrain, such as Rain Forest, Prairie, Highlands, etc. 
 
 What makes things hard to understand is there are such things as a Desert Highland. In cases like these, the final terrain listed is the value of the terrain for production and modifers values. For example, a Desert Highland is a highland for production values, but will look different from a prairie highland. 
 
