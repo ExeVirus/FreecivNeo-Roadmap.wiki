@@ -17,9 +17,8 @@
 1. Ice
 2. Forest
 3. Rain-forest
-4. Oasis
-5. Wetland
-6. rivers?
+4. Wetland
+5. rivers?
 
 ### List of Terrain resources
 
@@ -32,6 +31,7 @@
 7. Oxen
 8. Clay
 9. Stone
+10. Oasis
 
 ### List of Core resources
 
