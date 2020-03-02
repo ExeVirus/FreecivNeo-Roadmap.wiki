@@ -51,3 +51,59 @@ Below, you will find a base terrain table describing the various end-type terrai
 | [Clay](Clay.md) | 0 | 1 | 0 | 0 | 1 | 0 |
 | [Stone](Stone.md) | 0 | 1 (2) | 0 | 0 | 1 | 0 |
 
+## Rarities
+| Name | Food | Production | Gold | Food when improved (with fertilizer) | Production when improved | Gold when improved |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Cotton](Cotton.md) | 0 | 0 | 2 | 0 (1) | 0 | 1 |
+| [Spices](Spices.md) | 0 | 0 | 2 | 0 (1) | 0 | 1 |
+| [Sugar](Sugar.md) | 0 | 0 | 2 | 0 (1) | 0 | 1 |
+| [Beaver](Beaver.md) | 0 | 0 | 2 | 0 | 0 | 1 |
+| [Silk Worms](Silk_Worms.md) | 0 | 0 | 2 | 0 (1) | 0 | 1 |
+| [Dyes](Dyes.md) | 0 | 0 | 2 | 0 (1) | 0 | 1 |
+| [Frankincense](Frankincense.md) | 0 | 0 | 2 | 0 (1) | 0 | 1 |
+| [Grapes](Grapes.md) | 1 | 0 | 1 | 0 (1) | 0 | 1 |
+| [Copper](Copper.md) | 0 | 1 | 1 | 0 | 1 | 1 |
+| [Silver](Silver.md) | 0 | 0 | 2 | 0 | 0 | 1 |
+| [Gold](Gold.md) | 0 | 0 | 3 | 0 | 0 | 1 |
+| [Marble](Marble.md) | 0 | 1 | 1 | 0 | 1 | 1 |
+| [Salt](Salt.md) | 1 | 0 | 1 | 1 | 1 | 0 |
+| [Gems](Gems.md) | 0 | 0 | 2 | 0 | 0 | 1 |
+| [Chocolate](Chocolate.md) | 1 | 0 | 1 | 0 (1) | 0 | 1 | 
+| [Lobster](Lobster.md) | 1 | 0 | 1 | 0 (1) | 0 (1) | 0 |
+| [Diamond](Diamond.md) | 0 | 0 | 2 | 0 | 0 (1) | 0 (1) |
+| [Whales](Whales.md) | 1 | 0 | 1 | 0 (1) | 0 | 1 |
+
+## Every Combination of Tiles Found in Freeciv-Neo
+| Name | Effective Tile | Food | Production | Gold | Terraform (IRR) | Terraform (Mine) | All Possible Resources |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Snow | Snow | 0 | 0 | 0 | N/A | N/A | Deer, Stone, Uranium |
+| Desert | Desert | 0 | 0 | 0 |
+| Tundra | Tundra |
+| Coast | Coast |
+| Atoll | Atoll |
+| Ocean | Ocean |
+| Grassland | Grassland |
+| Prairie | Prairie | 
+| Lake | Lake |
+| Mountain | Mountain |
+| Snow, Highlands | Highlands |
+| Snow, Forest | Forest |
+| Snow, Mountain | Mountain |
+| Desert, Flood Plain | Flood Plain |
+| Desert, Highlands | Highlands |
+| Desert, Oasis | Oasis |
+| Desert, Mountain | Mountain |
+| Tundra, Highlands | Highlands |
+| Tundra, Highlands, Forest | Forest |
+| Tundra, Forest | Forest |
+| Tundra, Mountain | Mountain |
+| Grassland, Highlands | Highlands |
+| Grassland, Highlands, Rain Forest | Rain Forest |
+| Grassland, Rain Forest | Rain Forest |
+| Grassland, Wetland | Wetland | 
+| Prairie, Forest | Forest |
+| Prairie, Highland | Highland |
+| Prairie, Highland, Forest | Forest | 
+| Prairie, Mountain | Mountain |
+| Prairie, Wetland | Wetland |
+| Ocean, Ice | Ice |
